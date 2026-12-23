@@ -13,7 +13,7 @@ By the end, you’ll have an open repository that meets academic transparency st
 - Use **GitHub Codespaces** to prepare and test an AI project in a reproducible cloud environment.  
 - Apply **open license templates** to clarify ownership and reuse terms.  
 - Document datasets, workflows, and AI models using structured Markdown and README conventions.  
-- Reflect on responsible openness and credit in `/deliverables/REFLECTION.md`.
+- Reflect on responsible openness and credit in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **GitHub Codespaces** – to build and edit your project in a reproducible cloud workspace.  
@@ -89,10 +89,10 @@ By the end, you’ll have an open repository that meets academic transparency st
 - **Rendering issues?** Preview Markdown using the GitHub editor to ensure formatting consistency.  
 
 ## Deliverable Checklist
-- [x] Repository created and opened in Codespaces.  
-- [x] AI project files uploaded and organized.  
-- [x] README, LICENSE, and DATA_MODEL_CARD.md completed.  
-- [x] Reflection saved to `/deliverables/REFLECTION.md`.  
+- [ ] Repository created and opened in Codespaces.  
+- [ ] AI project files uploaded and organized.  
+- [ ] README, LICENSE, and DATA_MODEL_CARD.md completed.  
+- [ ] Reflection saved to `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
