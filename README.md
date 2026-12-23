@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Open publishing strengthens collaboration, transparency, and trust in AI research and teaching.  
 This tutorial introduces how to publish AI-enabled projects openly on GitHub using **Copilot** and **Codespaces**, with a focus on responsible licensing, documentation, and reproducibility.  
 By the end, you’ll have an open repository that meets academic transparency standards and invites reuse, adaptation, and community collaboration.
@@ -94,5 +96,4 @@ By the end, you’ll have an open repository that meets academic transparency st
 - [ ] README, LICENSE, and DATA_MODEL_CARD.md completed.  
 - [ ] Reflection saved to `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
