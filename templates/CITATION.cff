@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Your Project Title"
+authors:
+  - family-names: "Your Family Name"
+    given-names: "Your Given Name"
+version: "1.0"
+date-released: "2026-12-24"
+url: "https://github.com/your-username/your-repository"

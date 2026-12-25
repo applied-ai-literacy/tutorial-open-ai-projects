@@ -1,20 +1,29 @@
 # How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
 title: Publishing Open AI Projects
-description: Publish an AI project on GitHub so that others can understand, trust and reuse it. You choose a
-  license, write the documentation, and describe the data and model in a short card.
+description: Publish an AI project on GitHub so that others can understand, trust and reuse it. You check what
+  is safe to share, choose a license, write the documentation, and describe the data and model in a short card.
 topics:
   - ai-practice
   - data-workflows
 tools:
-  - GitHub Codespaces
+  - GitHub
   - GitHub Copilot
-difficulty: Advanced
+difficulty: Intermediate
 duration: About 2 hours
-needs: A GitHub account with access to Codespaces and Copilot, and an AI project to publish.
+needs: A free GitHub account, and an AI project to publish or the sample project provided.
 license:
   name: MIT
   path: LICENSE
 attachments:
+  - path: templates/DATA_MODEL_CARD.md
+    page: README.md
+    label: Data and model card template
+  - path: examples/DATA_MODEL_CARD.md
+    page: README.md
+    label: Finished example of a data and model card
+  - path: sample-project/object_descriptions.csv
+    page: README.md
+    label: Sample project data
   - path: deliverables/REFLECTION.md
     page: README.md
     label: Reflection template
